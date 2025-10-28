@@ -1,0 +1,68 @@
+/* ============================
+   LAYOUT E ESTRUTURA
+============================ */
+
+/* Cabeçalho */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--color-primary);
+  color: white;
+  padding: var(--space-2) var(--space-4);
+}
+
+header img {
+  height: 60px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: var(--space-2);
+}
+
+/* Menu dropdown */
+nav li {
+  position: relative;
+}
+
+nav li ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  background-color: var(--color-primary-dark);
+  list-style: none;
+  padding: var(--space-1);
+  border-radius: 5px;
+}
+
+nav li:hover ul {
+  display: block;
+}
+
+/* Container principal (Grid 12 colunas) */
+main {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+/* Conteúdo central */
+main section,
+main article {
+  grid-column: span 12;
+  background: var(--color-light);
+  padding: var(--space-3);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Rodapé */
+footer {
+  background-color: var(--color-primary);
+  color: white;
+  text-align: center;
+  padding: var(--space-2);
+}

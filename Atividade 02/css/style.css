@@ -1,0 +1,51 @@
+/* ============================
+   DESIGN SYSTEM GLOBAL
+============================ */
+
+/* Variáveis */
+:root {
+  /* Paleta de cores */
+  --color-primary: #2b6cb0;
+  --color-primary-dark: #2c5282;
+  --color-secondary: #68d391;
+  --color-accent: #f6ad55;
+  --color-bg: #f5f7fa;
+  --color-light: #ffffff;
+  --color-dark: #1a202c;
+  --color-gray: #718096;
+
+  /* Tipografia */
+  --font-family: "Arial", Helvetica, sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 28px;
+
+  /* Espaçamento modular (8px scale) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+}
+
+/* Reset e estilo base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg);
+  color: var(--color-dark);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

@@ -1,0 +1,52 @@
+/* ============================
+   RESPONSIVIDADE
+============================ */
+
+/* Menu hambúrguer */
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  nav ul {
+    flex-direction: column;
+    display: none;
+    background: var(--color-primary);
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    padding: var(--space-2);
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+/* Breakpoints responsivos */
+@media (max-width: 1200px) {
+  main { grid-template-columns: repeat(8, 1fr); }
+}
+
+@media (max-width: 992px) {
+  main { grid-template-columns: repeat(6, 1fr); }
+}
+
+@media (max-width: 768px) {
+  main { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (max-width: 576px) {
+  main { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 400px) {
+  main { grid-template-columns: 1fr; }
+}
